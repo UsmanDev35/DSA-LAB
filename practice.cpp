@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "DSA Lab Project" << endl;
+    cout << "DSA Lab evaluation" << endl;
     return 0;
 }
